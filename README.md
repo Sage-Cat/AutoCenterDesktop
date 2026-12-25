@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Development has stopped.** This repository is no longer maintained.
+
 # AutoCenterDesktop
 
 AutoCenterDesktop is a legacy Ukrainian-language Qt 5 desktop application for a small automotive-goods business. It keeps products, stock movements, customers, sellers, vehicles, invoices, receipts, and barcode labels in a local SQLite database. It can also import supplier XML and generate printable HTML or MEDOC-oriented XML documents.
